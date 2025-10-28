@@ -1,0 +1,13 @@
+# Dependências do Node
+/node_modules
+
+# Arquivos de log e cache
+npm-debug.log*
+yarn-error.log*
+.DS_Store
+
+# Variáveis de Ambiente (CRUCIAL para segurança)
+.env
+
+# Diretórios temporários de editores
+.vscode
